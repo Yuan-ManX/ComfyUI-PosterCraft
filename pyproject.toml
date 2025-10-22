@@ -1,0 +1,37 @@
+[project]
+name = "postercraft"
+description = "ComfyUI-PosterCraft is now available in ComfyUI, PosterCraft is a unified framework for high-quality aesthetic poster generation that excels in precise text rendering, seamless integration of abstract art, striking layouts, and stylistic harmony."
+version = "1.0.0"
+license = {file = "LICENSE"} 
+# classifiers = [
+#     # For OS-independent nodes (works on all operating systems)
+#     "Operating System :: OS Independent",
+#
+#     # OR for OS-specific nodes, specify the supported systems:
+#     "Operating System :: Microsoft :: Windows",  # Windows specific
+#     "Operating System :: POSIX :: Linux",  # Linux specific
+#     "Operating System :: MacOS",  # macOS specific
+#
+#     # GPU Accelerator support. Pick the ones that are supported by your extension.
+#     "Environment :: GPU :: NVIDIA CUDA",    # NVIDIA CUDA support
+#     "Environment :: GPU :: AMD ROCm",       # AMD ROCm support
+#     "Environment :: GPU :: Intel Arc",      # Intel Arc support
+#     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
+#     "Environment :: GPU :: Apple Metal",    # Apple Metal support
+# ]
+
+dependencies = ["# Torch", "torch==2.6.0", "torchvision==0.21.0", "transformers==4.51.3", "diffusers==0.33.1", "accelerate==1.6.0", "peft==0.15.2", "safetensors==0.5.3", "lightning==2.5.1.post0", "# Image Processing", "opencv-python==4.11.0.86", "pillow==11.2.1", "# Data", "numpy==2.2.5", "pandas==2.2.3", "matplotlib==3.10.3", "# HuggingFace", "datasets==3.5.1", "tokenizers==0.21.1", "huggingface-hub==0.30.2", "sentencepiece==0.2.0", "# Web Service", "fastapi==0.115.12", "gradio==5.32.0", "gradio-client==1.10.2", "uvicorn==0.34.2", "starlette==0.46.2", "aiofiles==24.1.0", "# Utils", "tqdm==4.67.1", "click==8.1.8", "typer==0.15.3", "pydantic==2.11.3", "jinja2==3.1.6", "pyyaml==6.0.2", "requests==2.32.3", "einops==0.8.1", "ruff==0.11.9"]
+
+[project.urls]
+Repository = "https://github.com/Yuan-ManX/ComfyUI-PosterCraft"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/Yuan-ManX/ComfyUI-PosterCraft/wiki"
+"Bug Tracker" = "https://github.com/Yuan-ManX/ComfyUI-PosterCraft/issues"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-PosterCraft"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
